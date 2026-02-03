@@ -1,0 +1,103 @@
+
+
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f4f8; 
+  padding: 30px;
+  color: #1a1a1a;
+}
+
+
+.form1 {
+  margin-bottom: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.in1{
+
+  padding: 10px;
+  border: 1px solid #1a1c1d; 
+  border-radius: 5px;
+  font-size: 14px;
+ 
+  background-color: #ffffff; 
+  color: #1a1a1a;
+}
+
+.in2{
+padding: 10px 20px;
+
+
+
+}
+
+
+
+
+
+
+.w1 {
+  padding: 10px 15px;
+  background-color: #69abee; 
+  border: none;
+  color: rgb(0, 0, 0);
+  font-weight: bold;
+  border-radius: 5px;
+  
+  
+}
+
+
+
+
+
+.a1 {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+.a1 li {
+  background-color: #656b6d; 
+  padding: 10px 15px;
+  margin-bottom: 8px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #cfd8dc; 
+}
+
+.a1 li button {
+  background-color: #2749ba; 
+  color: #ffffff;
+  padding: 5px 10px;
+}
+
+.a1 li input{color: black;}
+
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #e44747; 
+  border-radius: 5px;
+  overflow: hidden;
+  margin-bottom: 100px;
+}
+
+table th,
+table td {
+  padding: 10px;
+  border: 1px solid #797979; 
+  text-align: left;
+}
+
+table th {
+  background-color: #ffffff; 
+  color: rgb(0, 0, 0);
+}
+
+
